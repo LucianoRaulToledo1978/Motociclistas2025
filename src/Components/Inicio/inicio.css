@@ -1,0 +1,56 @@
+
+#container-principal{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /*align-items: center;*/
+    gap: 20px;
+}
+
+.article{
+    width: 1000px;
+
+    column-count: 3;
+    column-gap: 10px;
+}
+
+.aside{
+    background-color: ghostwhite;
+    color: black;
+    width: 400px;
+    padding: 5px;
+}
+
+#cuelgamono{
+    float: left;
+    margin-right: 4px;
+    
+}
+
+#titulo-principal{
+    text-align: center;
+    font-size: 25px;
+
+}   
+
+#titulo-secundario{
+    text-align: center;
+    font-size: 25px;
+
+}   
+
+footer{
+    text-align: center;
+}
+
+.sapo:hover{
+    width: 1000px;
+    border-radius: 25px;
+    box-shadow: 15px 15px 10px gray;
+}
+
+.portada:hover{
+    width: 800px;
+    border-radius: 25px;
+    box-shadow: 15px 15px 10px gray;
+}
