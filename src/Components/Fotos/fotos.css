@@ -1,15 +1,71 @@
-.mariana_luciano{
+/* ----- ESTILOS BASE ----- */
 
-    margin: 10px;
-
-    border: 2px solid white;
-    border-radius: 25px;
-    box-shadow: 15px 15px 10px gray;
-
-    width: 400px;
-
+.mariana_luciano {
+  display: block;
+  margin: 20px auto;
+  border: 2px solid white;
+  border-radius: 25px;
+  box-shadow: 15px 15px 10px gray;
+  width: 400px;
+  max-width: 90%;
+  transition: all 0.3s ease;
 }
 
-.mariana_luciano:hover{
-    width: 800px;
+.mariana_luciano:hover {
+  transform: scale(1.1);
+  box-shadow: 20px 20px 15px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+  text-align: center;
+  font-weight: bold;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+/* ----- ESTILOS RESPONSIVE ----- */
+
+/* 📱 Celulares */
+@media (max-width: 600px) {
+  .mariana_luciano {
+    width: 90%;
+    box-shadow: 8px 8px 6px gray;
+  }
+
+  .mariana_luciano:hover {
+    transform: scale(1.05);
+  }
+
+  footer {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+/* 📱 Tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .mariana_luciano {
+    width: 70%;
+  }
+
+  .mariana_luciano:hover {
+    transform: scale(1.08);
+  }
+
+  footer {
+    font-size: 15px;
+  }
+}
+
+/* 💻 Pantallas grandes */
+@media (min-width: 1025px) {
+  .mariana_luciano {
+    width: 400px;
+  }
+
+  .mariana_luciano:hover {
+    transform: scale(1.2);
+  }
 }
